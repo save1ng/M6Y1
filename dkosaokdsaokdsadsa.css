@@ -1,0 +1,28 @@
+body {
+    background-image: linear-gradient(#000000,#26A6BD);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.Container {
+    display:flex ;
+    align-items: center;
+    justify-content: center;
+    perspective: 480px;
+    margin: 350px;
+    width: 400px;
+    height: 400px;
+}
+
+.inner {
+    border: 3px solid blue;
+    border-radius: 20px;
+    align-items: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+}
